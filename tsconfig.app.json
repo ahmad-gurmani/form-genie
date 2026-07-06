@@ -4,14 +4,23 @@
     "target": "ES2020",
     "useDefineForClassFields": true,
     "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "types": ["@types/chrome", "node"],
     "module": "ESNext",
     "skipLibCheck": true,
 
     "baseUrl": ".",
     "paths": {
-      "@/*": [
-        "./src/*"
-      ]
+      "@types/*": ["./src/types/*"],
+      "@utils/*": ["./src/utils/*"],
+      "@services/*": ["./src/services/*"],
+      "@content/*": ["./src/content/*"],
+      "@faker/*": ["./src/faker/*"],
+      "@data/*": ["./src/data/*"],
+      "@background/*": ["./src/background/*"],
+      "@popup/*": ["./src/popup/*"],
+      "@options/*": ["./src/options/*"],
+      "@styles/*": ["./src/styles/*"],
+      "@/*": ["./src/*"]
     },
 
     /* Bundler mode */
